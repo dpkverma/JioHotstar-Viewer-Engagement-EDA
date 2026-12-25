@@ -165,4 +165,4 @@ Python, pandas, NumPy, matplotlib, seaborn (pair plot and some charts), SciPy, J
 - Next steps: add a significance test (for example ANOVA or Kruskal-Wallis) for the device completion gap, and analyse drop-off by content title to guide renewal decisions.
 
 ## Author
-**<Deepak>** · [LinkedIn](linkedin.com/in/deepak-b5a7b23b3) · [GitHub](https://github.com/dpkverma)
+**Deepak** · [LinkedIn](https://www.linkedin.com/in/deepak-b5a7b23b3/) · [GitHub](https://github.com/dpkverma)
